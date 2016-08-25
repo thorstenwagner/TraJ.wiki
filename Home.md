@@ -4,7 +4,9 @@ For TraJ a trajectory is just a list of positions:
 
 <img src="http://yuml.me/diagram/scruffy/class/[Trajectory]1-2..*[Positions]" >
 
-Between every two successive position is constant time interval ![](http://mathurl.com/yyp4u8q.png).
+Each position is defined by ![](http://mathurl.com/hfyf9jv.png)
+
+Between every two successive position is constant time interval ![](http://mathurl.com/yyp4u8q.png) over a period of time ![](http://mathurl.com/hj9kyy8.png).
 These positions could be 1D, 2D and 3D. However, most of the trajectory features are restricted to 2D trajectories. 
 
 ## Features
