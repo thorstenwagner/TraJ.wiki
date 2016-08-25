@@ -9,7 +9,7 @@ These positions could be 1D, 2D and 3D. However, most of the trajectory features
 
 ## Features
 ### Asymmetry3:
-The Asymmetry3 *a<sup>3</sup>* feature characterizes the asymmetry of the trajectory. 
+The Asymmetry3 *a<sub>3</sub>* feature characterizes the asymmetry of the trajectory. 
 It was implemented according to Helmuth et al. (2007). It is defined as
 
 ![](http://mathurl.com/zg9ul3a.png)
