@@ -4,6 +4,14 @@ For TraJ a trajectory is just a list of positions:
 
 <img src="http://yuml.me/diagram/scruffy/class/[Trajectory]1-2..*[Positions]" >
 
+Each position is 
 These positions could be 1D, 2D and 3D. However, most of the trajectory features are restricted to 2D trajectories. 
 
-Here I'm going to add a description of the different features....
+Asymmetry3:
+The Asymmetry3 *a<sup>3</sup>* feature characterizes the asymmetry of the trajectory. 
+It was implemented according to Helmuth et al. [1]. It is defined as
+![](http://mathurl.com/zg9ul3a.png)
+
+
+References:
+[1]Helmuth, J.A. et al., 2007. A novel supervised trajectory segmentation algorithm identifies distinct types of human adenovirus motion in host cells. Journal of structural biology, 159(3), pp.347–58.
