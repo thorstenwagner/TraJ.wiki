@@ -29,7 +29,8 @@ Similar to the Asymmetry feature but modified by Helmuth et al. (2007). It is de
 
 ![](http://mathurl.com/zg9ul3a.png)
 
-
+### AspectRatio
+Defined as the ratio of the long and short side of the minimum bounding rectangle. It is 1 for very symmetric trajectories and increases for more elongated trajectories.
 
 ## References:
 
