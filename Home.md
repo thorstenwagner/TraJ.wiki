@@ -14,7 +14,7 @@ It was implemented according to Helmuth et al. (2007). It is defined as
 
 ![](http://mathurl.com/zg9ul3a.png)
 
-Whereas ![](http://mathurl.com/358l6v6.png) and LAMDA2 are the eigenvalues of radius of hyration tensor T:
+Whereas ![](http://mathurl.com/358l6v6.png) and ![](http://mathurl.com/hhagxkr.png) are the eigenvalues of radius of hyration tensor T:
 
 ![](http://mathurl.com/zby4ayu.png)
 
