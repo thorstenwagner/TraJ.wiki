@@ -12,6 +12,10 @@ Between every two successive position is constant time interval ![](http://mathu
 These positions could be 1D, 2D and 3D. However, most of the trajectory features are restricted to 2D trajectories.
 A change in position ![](http://mathurl.com/h5j7onc.png) is called a step. The step length is defined as the euclidian norm ![](http://mathurl.com/jumu44u.png). A subtrajectory ![](http://mathurl.com/jvfz9lq.png) is a part of trajectory. 
 
+A very popular function is the mean squared displacement function and is defined as
+
+![](http://mathurl.com/jtjtf2q.png)
+
 ## Features
 
 ### Asymmetry:
