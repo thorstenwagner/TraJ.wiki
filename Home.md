@@ -19,6 +19,11 @@ Whereas ![](http://mathurl.com/358l6v6.png) and ![](http://mathurl.com/hhagxkr.p
 
 ![](http://mathurl.com/zby4ayu.png)
 
+### Asymeetry2
+Suggested by Saxton (1993) as well, the Asymmetry2 feature is equal to 0 for circularly symmetric trajectories and 1 for linear trajectories:
+
+![](http://mathurl.com/jhjzfxj.png)
+
 ### Asymmetry3:
 Similar to the Asymmetry feature but modified by Helmuth et al. (2007). It is defined as
 
