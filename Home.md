@@ -8,15 +8,21 @@ Each position is
 These positions could be 1D, 2D and 3D. However, most of the trajectory features are restricted to 2D trajectories. 
 
 ## Features
-### Asymmetry3:
-The Asymmetry3 *a<sub>3</sub>* feature characterizes the asymmetry of the trajectory. 
-It was implemented according to Helmuth et al. (2007). It is defined as
 
-![](http://mathurl.com/zg9ul3a.png)
+### Asymmetry:
+The Asymmetry feature a characterizes the asymmetry of the trajectory. 
+It was implemented according to Helmuth et al. (2007). It is defined as
+![](http://mathurl.com/zmpgwo2.png)
 
 Whereas ![](http://mathurl.com/358l6v6.png) and ![](http://mathurl.com/hhagxkr.png) are the eigenvalues of radius of hyration tensor T:
 
 ![](http://mathurl.com/zby4ayu.png)
+
+### Asymmetry3:
+Similar to the Asymmetry feature a but modified by Helmuth et al. (2007). It is defined as
+
+![](http://mathurl.com/zg9ul3a.png)
+
 
 
 ## References:
