@@ -1,4 +1,4 @@
-Welcome to the TraJ wiki!
+# Welcome to the TraJ wiki!
 
 For TraJ a trajectory is just a list of positions:
 
@@ -7,9 +7,10 @@ For TraJ a trajectory is just a list of positions:
 Each position is 
 These positions could be 1D, 2D and 3D. However, most of the trajectory features are restricted to 2D trajectories. 
 
-Asymmetry3:
+## Asymmetry3:
 The Asymmetry3 *a<sup>3</sup>* feature characterizes the asymmetry of the trajectory. 
 It was implemented according to Helmuth et al. [1]. It is defined as
+
 ![](http://mathurl.com/zg9ul3a.png)
 
 
