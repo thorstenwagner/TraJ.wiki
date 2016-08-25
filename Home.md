@@ -37,6 +37,9 @@ Relates the squared net displacement to the sum of squared step lengths. Based o
 
 ![](http://mathurl.com/gpuvfmx.png)
 
+### Elongation
+Estimates the the elongation by 1 - S/L where S is the short side and L the long side of the minimum bounding rectangle. When the trajectory consits of colinear points, the elgonation is 1 by default.
+
 ## References:
 
 Helmuth, J.A. et al., 2007. A novel supervised trajectory segmentation algorithm identifies distinct types of human adenovirus motion in host cells. Journal of structural biology, 159(3), pp.347–58.
