@@ -15,5 +15,6 @@ It was implemented according to Helmuth et al. [1]. It is defined as
 ![](http://mathurl.com/zg9ul3a.png)
 
 
-References:
+## References:
+
 [1]Helmuth, J.A. et al., 2007. A novel supervised trajectory segmentation algorithm identifies distinct types of human adenovirus motion in host cells. Journal of structural biology, 159(3), pp.347–58.
