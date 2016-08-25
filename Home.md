@@ -10,8 +10,9 @@ These positions could be 1D, 2D and 3D. However, most of the trajectory features
 ## Features
 
 ### Asymmetry:
-The Asymmetry feature a characterizes the asymmetry of the trajectory. 
-It was implemented according to Helmuth et al. (2007). It is defined as
+The Asymmetry feature a characterizes the asymmetry of the trajectory. It is equal to 0 for circularly symmetric trajectories and 1 for linear trajectories.
+It was implemented according to Saxton (1993) and is defined as
+
 ![](http://mathurl.com/zmpgwo2.png)
 
 Whereas ![](http://mathurl.com/358l6v6.png) and ![](http://mathurl.com/hhagxkr.png) are the eigenvalues of radius of hyration tensor T:
@@ -19,7 +20,7 @@ Whereas ![](http://mathurl.com/358l6v6.png) and ![](http://mathurl.com/hhagxkr.p
 ![](http://mathurl.com/zby4ayu.png)
 
 ### Asymmetry3:
-Similar to the Asymmetry feature a but modified by Helmuth et al. (2007). It is defined as
+Similar to the Asymmetry feature but modified by Helmuth et al. (2007). It is defined as
 
 ![](http://mathurl.com/zg9ul3a.png)
 
@@ -28,3 +29,5 @@ Similar to the Asymmetry feature a but modified by Helmuth et al. (2007). It is 
 ## References:
 
 Helmuth, J.A. et al., 2007. A novel supervised trajectory segmentation algorithm identifies distinct types of human adenovirus motion in host cells. Journal of structural biology, 159(3), pp.347–58.
+
+Saxton, M.J., 1993. Lateral diffusion in an archipelago. Single-particle diffusion. Biophysical Journal, 64(6), pp.1766–1780.
