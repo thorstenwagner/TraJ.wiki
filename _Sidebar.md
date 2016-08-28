@@ -4,6 +4,7 @@
     * [Asymmetry2](https://github.com/thorstenwagner/TraJ/wiki#asymmetry2)
     * [Asymmetry3](https://github.com/thorstenwagner/TraJ/wiki#asymmetry3)
     * [Aspect ratio](https://github.com/thorstenwagner/TraJ/wiki#aspect-ratio)
+    * [Boundedness](https://github.com/thorstenwagner/TraJ/wiki#boundedness)
     * [Efficiency](https://github.com/thorstenwagner/TraJ/wiki#efficiency)
     * [Elongation](https://github.com/thorstenwagner/TraJ/wiki#elongation)
     * [Fractal dimension](https://github.com/thorstenwagner/TraJ/wiki#fractal-dimension)
