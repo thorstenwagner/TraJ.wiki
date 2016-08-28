@@ -8,3 +8,4 @@
     * [Elongation](https://github.com/thorstenwagner/TraJ/wiki#elongation)
     * [Fractal dimension](https://github.com/thorstenwagner/TraJ/wiki#fractal-dimension)
     * [Gaussianity](https://github.com/thorstenwagner/TraJ/wiki#gaussianity)
+    * [Kurtosis](https://github.com/thorstenwagner/TraJ/wiki#kurtosis)
