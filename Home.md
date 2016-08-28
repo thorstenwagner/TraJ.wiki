@@ -42,6 +42,11 @@ Similar to the Asymmetry feature but modified by Helmuth et al. (2007). It is de
 Defined as the ratio of the long and short side of the minimum bounding rectangle. It is 1 for very symmetric trajectories and increases for more elongated trajectories.
 
 ### Boundedness
+The boundedness quantifies how much a particle with diffusion coefficient D is restricted by a circular confinement of radius r when it diffuses for a time duration http://mathurl.com/j5e4vmc.png . We define it as follows:
+
+![](http://mathurl.com/jypmeag.png)
+
+When using it as trajectory feature, we estimate D by the short time diffusion coefficient (only the first two timelags are used) and r by the half of the maximum distance between any two position of the trajectory.
 
 ### Efficiency
 Relates the squared net displacement to the sum of squared step lengths. Based on Helmuth et al. (2007) and defined as:
