@@ -59,8 +59,26 @@ where L is the total length (sum over all steplengths), n the number of steps an
 
 It takes between around 1 for directed trajectories, values around 2 and values around 3 for confined or subdiffusion.
 
+### Gaussianity
+
+Proposed by Ernst et al. and defined as:
+
+![](http://mathurl.com/jnhv7es.png)
+
+where
+
+![](http://mathurl.com/jls4bm2.png)
+
+Whereas normal diffusion shows values of 0, other motion types show deviations of zero.
+
+
+
 ## References:
 
-Helmuth, J.A. et al., 2007. A novel supervised trajectory segmentation algorithm identifies distinct types of human adenovirus motion in host cells. Journal of structural biology, 159(3), pp.347–58.
+Ernst, D., Köhler, J. & Weiss, M. Probing the type of anomalous diffusion with single-particle tracking. Phys. Chem. Chem. Phys. 16, 7686–91 (2014).
 
-Saxton, M.J., 1993. Lateral diffusion in an archipelago. Single-particle diffusion. Biophysical Journal, 64(6), pp.1766–1780.
+Helmuth, J. A., Burckhardt, C. J., Koumoutsakos, P., Greber, U. F. & Sbalzarini, I. F. A novel supervised trajectory segmentation algorithm identifies distinct types of human adenovirus motion in host cells. J. Struct. Biol. 159, 347–58 (2007).
+
+Katz, M. J. & George, E. B. Fractals and the analysis of growth paths. Bull. Math. Biol. 47, 273–286 (1985).
+
+Saxton, M. J. Lateral diffusion in an archipelago. Single-particle diffusion. Biophys. J. 64, 1766–1780 (1993).
