@@ -41,6 +41,8 @@ Similar to the Asymmetry feature but modified by Helmuth et al. (2007). It is de
 ### AspectRatio
 Defined as the ratio of the long and short side of the minimum bounding rectangle. It is 1 for very symmetric trajectories and increases for more elongated trajectories.
 
+### Boundedness
+
 ### Efficiency
 Relates the squared net displacement to the sum of squared step lengths. Based on Helmuth et al. (2007) and defined as:
 
@@ -77,8 +79,11 @@ For this feature we projected the 2D positions on the dominant eigenvector of ra
 
 ![](http://mathurl.com/j4bpqz4.png)
 
- 
+### Mean squared displacement ratio
 
+### Straightness
+ 
+### Trappedness
 
 ## References:
 
