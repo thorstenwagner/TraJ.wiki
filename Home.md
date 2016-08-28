@@ -71,6 +71,13 @@ where
 
 Whereas normal diffusion shows values of 0, other motion types show deviations of zero.
 
+### Kurtosis
+
+For this feature we projected the 2D positions on the dominant eigenvector of radius of gyration tensor. The definition of kurtosis is then based on the projected positions ![](http://mathurl.com/zytzg8h.png):
+
+![](http://mathurl.com/j4bpqz4.png)
+
+ 
 
 
 ## References:
