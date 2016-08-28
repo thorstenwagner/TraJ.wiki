@@ -49,6 +49,16 @@ Relates the squared net displacement to the sum of squared step lengths. Based o
 ### Elongation
 Estimates the the elongation by 1 - S/L where S is the short side and L the long side of the minimum bounding rectangle. When the trajectory consits of colinear points, the elgonation is 1 by default.
 
+### Fractal dimension
+
+The fractal path dimension was implemented according Katz et al. (1985) and is defined as:
+
+![](http://mathurl.com/z7fpmwk.png)
+ 
+where L is the total length (sum over all steplengths), n the number of steps and d is the largest distance between any two positions.
+
+It takes between around 1 for directed trajectories, values around 2 and values around 3 for confined or subdiffusion.
+
 ## References:
 
 Helmuth, J.A. et al., 2007. A novel supervised trajectory segmentation algorithm identifies distinct types of human adenovirus motion in host cells. Journal of structural biology, 159(3), pp.347–58.
