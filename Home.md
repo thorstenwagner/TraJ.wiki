@@ -87,6 +87,12 @@ For this feature we projected the 2D positions on the dominant eigenvector of ra
 ### Mean squared displacement ratio
 
 ### Straightness
+
+Relates the net displacement L to the sum of step lengths and is defined as:
+
+![](http://mathurl.com/hda9mdn.png)
+
+
  
 ### Trappedness
 
