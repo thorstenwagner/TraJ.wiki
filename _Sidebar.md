@@ -9,3 +9,6 @@
     * [Fractal dimension](https://github.com/thorstenwagner/TraJ/wiki#fractal-dimension)
     * [Gaussianity](https://github.com/thorstenwagner/TraJ/wiki#gaussianity)
     * [Kurtosis](https://github.com/thorstenwagner/TraJ/wiki#kurtosis)
+    * [Mean squared displacment ratio](https://github.com/thorstenwagner/TraJ/wiki#mean-squared-displacement-ratio)
+    * [Straightness](https://github.com/thorstenwagner/TraJ/wiki#straightness)
+    * [Trappedness](https://github.com/thorstenwagner/TraJ/wiki#trappedness)
