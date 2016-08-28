@@ -3,7 +3,7 @@
     * [Asymmetry](https://github.com/thorstenwagner/TraJ/wiki#asymmetry)
     * [Asymmetry2](https://github.com/thorstenwagner/TraJ/wiki#asymmetry2)
     * [Asymmetry3](https://github.com/thorstenwagner/TraJ/wiki#asymmetry3)
-    * [AspectRatio](https://github.com/thorstenwagner/TraJ/wiki#aspectratio)
+    * [Aspect ratio](https://github.com/thorstenwagner/TraJ/wiki#aspect-ratio)
     * [Efficiency](https://github.com/thorstenwagner/TraJ/wiki#efficiency)
     * [Elongation](https://github.com/thorstenwagner/TraJ/wiki#elongation)
     * [Fractal dimension](https://github.com/thorstenwagner/TraJ/wiki#fractal-dimension)
