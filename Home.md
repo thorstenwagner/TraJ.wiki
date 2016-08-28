@@ -61,7 +61,7 @@ It takes between around 1 for directed trajectories, values around 2 and values 
 
 ### Gaussianity
 
-Proposed by Ernst et al. and defined as:
+Proposed by Ernst et al. (2014) and defined as:
 
 ![](http://mathurl.com/jnhv7es.png)
 
