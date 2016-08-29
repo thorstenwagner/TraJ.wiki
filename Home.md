@@ -37,6 +37,9 @@ For the basic motion types normal diffusion, confined diffusion, anomalous diffu
 ## Features
 
 ### Alpha
+Anomalous exponent derived by fitting the MSD values to the function
+
+ ![](http://mathurl.com/z594zqr.png)
 
 ### Asymmetry
 The Asymmetry feature a characterizes the asymmetry of the trajectory. It is equal to 0 for circularly symmetric trajectories and 1 for linear trajectories.
