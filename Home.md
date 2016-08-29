@@ -11,7 +11,7 @@ Each position is defined by ![](http://mathurl.com/hfyf9jv.png)
 Between every two successive position is a constant timelag ![](http://mathurl.com/yyp4u8q.png). The trajectory is traced over a period of time ![](http://mathurl.com/hj9kyy8.png).
 These positions could be 1D, 2D and 3D. However, most of the trajectory features are restricted to 2D trajectories.
 A change in position ![](http://mathurl.com/h5j7onc.png) is called a step. The step length is defined as the euclidian norm ![](http://mathurl.com/jumu44u.png). A subtrajectory ![](http://mathurl.com/jvfz9lq.png) is a part of a trajectory. 
-
+### Mean square displacement
 A very popular function is the mean squared displacement function and is defined as
 
 ![](http://mathurl.com/jtjtf2q.png)
