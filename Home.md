@@ -42,6 +42,7 @@ To generate artifical trajectories of the basic motion types TraJ provides the f
 * Confined diffusion: [ConfinedDiffusionSimulator.java](https://github.com/thorstenwagner/TraJ/blob/master/src/main/java/de/biomedical_imaging/traJ/simulation/ConfinedDiffusionSimulator.java)
 
 ## Features
+To characterize trajectories TraJ provides several features:
 
 ### Alpha
 Anomalous exponent derived by fitting the MSD values to the function
