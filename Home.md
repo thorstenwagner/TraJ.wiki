@@ -86,6 +86,12 @@ For this feature we projected the 2D positions on the dominant eigenvector of ra
 
 ### Mean squared displacement ratio
 
+The MSD ratio characterizes the shape of the MSD curve. We define it as follows:
+
+![](http://mathurl.com/zu7xfne.png)
+
+where ![](http://mathurl.com/zgtmzs8.png). For Brownian motion it is 0, for restricted motion < 0 and for directed motion > 0.
+
 ### Straightness
 
 Relates the net displacement L to the sum of step lengths and is defined as:
