@@ -32,6 +32,8 @@ For the basic motion types normal diffusion, confined diffusion, anomalous diffu
 
 * Confined diffusion
 
+   ![](http://mathurl.com/jpz8krm.png)
+
 ## Features
 
 ### Alpha
