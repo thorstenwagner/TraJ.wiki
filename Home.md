@@ -92,9 +92,10 @@ Relates the net displacement L to the sum of step lengths and is defined as:
 
 ![](http://mathurl.com/hda9mdn.png)
 
-
- 
 ### Trappedness
+Based on Saxton, this features gives the probablity that a particle with diffusion coefficent D and traced for a period of time ![](http://mathurl.com/j5e4vmc.png) is trapped into a region ![](http://mathurl.com/zxyrhgs.png):
+
+![](http://mathurl.com/jb9ob8p.png)
 
 ## References:
 
