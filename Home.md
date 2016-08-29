@@ -34,7 +34,7 @@ For the **basic motion types** normal diffusion, confined diffusion, anomalous d
 
    ![](http://mathurl.com/jpz8krm.png)
 
-D is the diffusion coefficent, alpha the anomalous exponent < 0, v the velocity, ![](http://mathurl.com/hmyuww5.png) the radius of the confinement and ![](http://mathurl.com/449sbxm.png) and ![](http://mathurl.com/2fwb3mu.png) shape constants.
+D is the diffusion coefficent, ![](http://mathurl.com/827tag.png) the anomalous exponent (![](http://mathurl.com/827tag.png)< 1), v the velocity, ![](http://mathurl.com/hmyuww5.png) the radius of the confinement and ![](http://mathurl.com/449sbxm.png) and ![](http://mathurl.com/2fwb3mu.png) shape constants.
 
 ###Simulation
 To generate artifical trajectories of the basic motion types TraJ provides the following simulator classes:
