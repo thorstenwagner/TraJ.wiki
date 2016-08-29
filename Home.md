@@ -16,6 +16,16 @@ A very popular function is the mean squared displacement function and is defined
 
 ![](http://mathurl.com/jtjtf2q.png)
 
+For the basic motion types normal diffusion, confined diffusion, anomalous diffusion and directed motion the MSD should theoretically should follow one of this models:
+
+Normal diffusion:  
+
+Anomalous diffusion:
+
+Directed motion:
+
+Confined diffusion
+
 ## Features
 
 ### Alpha
