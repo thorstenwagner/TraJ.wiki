@@ -1,5 +1,6 @@
 * [Introduction](https://github.com/thorstenwagner/TraJ/wiki#introduction)
 * [Features](https://github.com/thorstenwagner/TraJ/wiki#features)
+    * [Alpha](https://github.com/thorstenwagner/TraJ/wiki#alpha)
     * [Asymmetry](https://github.com/thorstenwagner/TraJ/wiki#asymmetry)
     * [Asymmetry2](https://github.com/thorstenwagner/TraJ/wiki#asymmetry2)
     * [Asymmetry3](https://github.com/thorstenwagner/TraJ/wiki#asymmetry3)
