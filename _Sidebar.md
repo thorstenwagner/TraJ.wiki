@@ -1,4 +1,6 @@
 * [Introduction](https://github.com/thorstenwagner/TraJ/wiki#introduction)
+    * [Mean squared displacment](https://github.com/thorstenwagner/TraJ/wiki#mean-square-displacement)
+    * [Simulation](https://github.com/thorstenwagner/TraJ/wiki#simulation)
 * [Features](https://github.com/thorstenwagner/TraJ/wiki#features)
     * [Alpha](https://github.com/thorstenwagner/TraJ/wiki#alpha)
     * [Asymmetry](https://github.com/thorstenwagner/TraJ/wiki#asymmetry)
