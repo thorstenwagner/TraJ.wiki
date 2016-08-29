@@ -20,15 +20,15 @@ For the basic motion types normal diffusion, confined diffusion, anomalous diffu
 
 * Normal diffusion:
   
-![](http://mathurl.com/jkvgxh4.png)
+    ![](http://mathurl.com/jkvgxh4.png)
 
 * Anomalous diffusion:
   
-![](http://mathurl.com/z594zqr.png)
+   ![](http://mathurl.com/z594zqr.png)
 
 * Directed motion:
   
-![](http://mathurl.com/h8t8syg.png)
+   ![](http://mathurl.com/h8t8syg.png)
 
 * Confined diffusion
 
