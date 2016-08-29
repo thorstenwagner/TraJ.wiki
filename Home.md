@@ -16,7 +16,7 @@ A very popular function is the mean squared displacement function and is defined
 
 ![](http://mathurl.com/jtjtf2q.png)
 
-For the basic motion types normal diffusion, confined diffusion, anomalous diffusion and directed motion the MSD should theoretically should follow one of these models:
+For the **basic motion types** normal diffusion, confined diffusion, anomalous diffusion and directed motion the MSD should theoretically should follow one of these models:
 
 * Normal diffusion:
   
@@ -33,6 +33,13 @@ For the basic motion types normal diffusion, confined diffusion, anomalous diffu
 * Confined diffusion
 
    ![](http://mathurl.com/jpz8krm.png)
+
+
+To generate artifical trajectories of the basic motion types TraJ provides the following classes:
+* Normal diffusion: [FreeDiffusionSimulator.java](https://github.com/thorstenwagner/TraJ/blob/master/src/main/java/de/biomedical_imaging/traJ/simulation/FreeDiffusionSimulator.java)
+* Anomalous subdiffusion: [AnomalousDiffusionWMSimulation.java](https://github.com/thorstenwagner/TraJ/blob/master/src/main/java/de/biomedical_imaging/traJ/simulation/AnomalousDiffusionWMSimulation.java)
+* Directed motion: [ActiveTransportSimulator.java](https://github.com/thorstenwagner/TraJ/blob/master/src/main/java/de/biomedical_imaging/traJ/simulation/ActiveTransportSimulator.java)
+* Confined diffusion: [ConfinedDiffusionSimulator.java](https://github.com/thorstenwagner/TraJ/blob/master/src/main/java/de/biomedical_imaging/traJ/simulation/ConfinedDiffusionSimulator.java)
 
 ## Features
 
