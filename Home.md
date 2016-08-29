@@ -34,7 +34,7 @@ For the **basic motion types** normal diffusion, confined diffusion, anomalous d
 
    ![](http://mathurl.com/jpz8krm.png)
 
-
+###Simulation
 To generate artifical trajectories of the basic motion types TraJ provides the following simulator classes:
 * Normal diffusion: [FreeDiffusionSimulator.java](https://github.com/thorstenwagner/TraJ/blob/master/src/main/java/de/biomedical_imaging/traJ/simulation/FreeDiffusionSimulator.java)
 * Anomalous subdiffusion: [AnomalousDiffusionWMSimulation.java](https://github.com/thorstenwagner/TraJ/blob/master/src/main/java/de/biomedical_imaging/traJ/simulation/AnomalousDiffusionWMSimulation.java)
