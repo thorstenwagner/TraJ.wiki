@@ -18,7 +18,9 @@ A very popular function is the mean squared displacement function and is defined
 
 ## Features
 
-### Asymmetry:
+### Alpha
+
+### Asymmetry
 The Asymmetry feature a characterizes the asymmetry of the trajectory. It is equal to 0 for circularly symmetric trajectories and 1 for linear trajectories.
 It was implemented according to Saxton (1993) and is defined as
 
