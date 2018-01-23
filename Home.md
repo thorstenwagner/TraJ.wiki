@@ -57,7 +57,7 @@ It was implemented according to Saxton (1993) and is defined as
 
 ![](http://mathurl.com/zmpgwo2.png)
 
-Whereas ![](http://mathurl.com/358l6v6.png) and ![](http://mathurl.com/hhagxkr.png) are the eigenvalues of radius of hyration tensor T:
+Whereas ![](http://mathurl.com/358l6v6.png) and ![](http://mathurl.com/hhagxkr.png) are the eigenvalues of radius of gyration tensor T:
 
 ![](http://mathurl.com/zby4ayu.png)
 
